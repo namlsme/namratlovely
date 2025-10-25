@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hồ Sơ Cá Nhân - [Tên Của Bạn]</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Tải Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cài đặt cấu hình Tailwind và font Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Tùy chỉnh màu sắc chính (Accent color) */
+        .accent-color {
+            color: #4ade80; /* Màu xanh lá nổi bật */
+        }
+        .bg-accent-color {
+            background-color: #4ade80;
+        }
+        .border-accent-color {
+            border-color: #4ade80;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-sm shadow-lg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo/Tên -->
+            <a href="#" class="text-2xl font-bold accent-color">
+               Nam.Rat.LoveLy
+            </a>
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:accent-color transition duration-300">Trang Chủ</a>
+                <a href="#about" class="hover:accent-color transition duration-300">Giới Thiệu</a>
+                <a href="#contact" class="hover:accent-color transition duration-300">Liên Hệ</a>
+            </nav>
+            <!-- Menu Mobile (dạng nút) - Tự động ẩn/hiện không cần JS trong thiết kế này -->
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Hero Section (Trang Chủ) -->
+        <section id="home" class="min-h-screen flex items-center justify-center pt-24 pb-0 text-center md:text-left">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <!-- Ảnh Cá Nhân (Placeholder) -->
+                <div class="w-48 h-48 md:w-64 md:h-64 flex-shrink-0 relative">
+                    <!-- Sử dụng placeholder an toàn -->
+                    <img src="https://scontent.fsgn5-10.fna.fbcdn.net/v/t39.30808-6/448139630_445152051594405_6015588011572022101_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeEA6hFb2sGT1Oj_z_jsNVMfy2j7gOvU_YLLaPuA69T9goIKN9ny-4nftDjBqAGCWKUoaw6Tgmqtg6GOdtbp6hJ3&_nc_ohc=ivYzxtFPIrcQ7kNvwFD1v1X&_nc_oc=AdllMQSwJsrcP2cYHqr36fhfLW07ULUDrYSsMAxwm0dAsZ9KT-hDxf1MOyY_eLA4sfoo4j7kQcn3PuZh5jVKlwBn&_nc_zt=23&_nc_ht=scontent.fsgn5-10.fna&_nc_gid=QeqZPd-NwXcLzjEa95Cw_w&oh=00_AffloL35UeI02XyTR-m8JkDze-YWxA9o-v_-fvhh8xozRA&oe=690250DE"
+
+                         class="rounded-full object-cover w-full h-full shadow-2xl border-4 border-accent-color transition duration-500 hover:scale-105">
+                </div>
+                <!-- Thông Tin Giới Thiệu -->
+                <div class="md:w-3/5">
+                    <p class="text-xl text-gray-400 mb-2">Xin chào, tôi là</p>
+                    <h1 class="text-6xl sm:text-5xl font-extrabold mb-4 leading-tight">
+                        <span class="text-gray-100">Nguyễn Cảnh Hải Nam</span>
+                    </h1>
+                    <h2 class="text-3xl font-semibold accent-color mb-6">
+                        Sinh viên ngành Quản Lý Đất Đai  
+                    </h2>
+                    <p class="text-lg text-gray-400 mb-8">
+                        Tôi chuyên xây dựng các ứng dụng web hiệu suất cao và giao diện người dùng trực quan. Với kinh nghiệm về công nghệ hiện đại, tôi luôn tìm kiếm những thử thách mới và cơ hội để tạo ra các giải pháp có ý nghĩa.
+                    </p>
+                    <a href="#contact" class="inline-block px-8 py-3 bg-accent-color text-gray-900 font-bold rounded-lg shadow-lg hover:shadow-xl transform hover:translate-y-[-2px] transition duration-300">
+                        Bắt Đầu Trao Đổi
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. About Me Section (Giới Thiệu) -->
+        <section id="about" class="py-20 border-t border-gray-700">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                Giới Thiệu <span class="accent-color">Bản Thân</span>
+            </h2>
+            <div class="bg-gray-800 p-8 rounded-xl shadow-2xl transition duration-500 hover:shadow-accent-lg">
+                <div class="text-lg space-y-6 text-gray-300">
+                    <p>
+                        Tôi tên là Nguyễn Cảnh Hải Nam, sinh ra và lớn lên tại thành phố Đà Lạt, Tỉnh Lâm Đồng. Ngay từ nhỏ, tôi đã có niềm đam mê mãnh liệt với công nghệ và cách nó có thể thay đổi cuộc sống hàng ngày. Điều này đã dẫn tôi đến con đường Phát triển web.
+                    </p>
+                    <p>
+                        Triết lý làm việc của tôi là tập trung vào chi tiết, tối ưu hiệu suất và luôn đặt người dùng làm trung tâm. Tôi tin rằng sự học hỏi không ngừng là chìa khóa để thành công trong thế giới công nghệ luôn thay đổi.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Contact Section (Liên Hệ) -->
+        <section id="contact" class="py-20 border-t border-gray-700">
+            <h2 class="text-4xl font-bold mb-12 text-center">
+                <span class="accent-color">Liên Hệ</span> Với Tôi
+            </h2>
+
+            <!-- Đã tăng max-width từ max-w-lg lên max-w-2xl -->
+            <div class="bg-gray-800 p-8 rounded-xl shadow-2xl max-w-3xl mx-auto">
+                <p class="text-lg text-center mb-6 text-gray-300">
+                </p>
+
+                <!-- Thông tin liên hệ cơ bản (Lưới 2 cột trên desktop/tablet) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                    <div class="flex items-center p-3 bg-gray-900 rounded-lg">
+                        <span class="text-accent-color mr-3 text-xl"><i class="fa-solid fa-envelope"></i></span>
+                        <div>
+                            <p class="text-sm text-gray-400">Email:</p>
+                            <a  class="font-medium text-gray-200 hover:accent-color">nguyencanhhainam@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center p-3 bg-gray-900 rounded-lg">
+                        <span class="text-accent-color mr-3 text-xl"><i class="fa-solid fa-phone"></i></span>
+                        <div>
+                            <p class="text-sm text-gray-400">Điện thoại:</p>
+                            <a  class="font-medium text-gray-200 hover:accent-color">(+84) *** *** 579</a>
+                        </div>
+                    </div>
+                    <!-- Mục Discord -->
+                    <div class="flex items-center p-3 bg-gray-900 rounded-lg">
+                        <span class="text-accent-color mr-3 text-xl"><i class="fa-brands fa-discord"></i></span>
+                        <div>
+                            <p class="text-sm text-gray-400">Discord ID:</p>
+                            <span class="font-medium text-gray-200 hover:accent-color">nam.rat.lovely</span>
+                        </div>
+                    </div>
+                    <!-- Mục Facebook -->
+                    <div class="flex items-center p-3 bg-gray-900 rounded-lg">
+                        <span class="text-accent-color mr-3 text-xl"><i class="fa-brands fa-facebook"></i></span>
+                        <div>
+                            <p class="text-sm text-gray-400">Facebook:</p>
+                            <a href="https://facebook.com/Nam.Rat.Lovely/" class="font-medium text-gray-200 hover:accent-color">facebook.com/Nam.Rat.Lovely</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Liên Hệ (Dạng placeholder vì cần backend) -->
+                <p class="text-sm text-center text-gray-500 italic">
+                    
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-12 py-8 border-t border-gray-700 text-center text-gray-500">
+        <p>&copy; 2025. Được thiết kế và xây dựng bởi Nguyễn Cảnh Hải Nam.</p>
+        <p class="text-xs mt-1">Trang web này được xây dựng hoàn toàn bằng HTML, Tailwind CSS, và JavaScript đơn giản.</p>
+    </footer>
+
+    <!-- JavaScript cho hiệu ứng cuộn mượt mà (Smooth Scrolling) -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                // Ngăn chặn hành động mặc định của liên kết
+                e.preventDefault();
+
+                // Lấy ID của phần tử mục tiêu (ví dụ: '#about')
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    // Cuộn đến phần tử mục tiêu một cách mượt mà
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80, // Trừ đi chiều cao header
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
